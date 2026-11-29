@@ -33,7 +33,8 @@
     function show(n){i=(n+items.length)%items.length;var a=items[i];img.src=a.getAttribute('href');img.alt=a.querySelector('img').alt;cap.textContent=(i+1)+' / '+items.length;}
     function open(n){last=document.activeElement;show(n);lb.hidden=false;document.body.style.overflow='hidden';lb.querySelector('.lb-x').focus();}
     function close(){lb.hidden=true;document.body.style.overflow='';if(last)last.focus();}
-    items.forEach(function(a,n){a.addEventListener('click',function(e){e.preventDefault();open(n);});});
+    var all=items.slice();
+    all.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();items=all.filter(function(x){return x.offsetParent!==null;});open(Math.max(0,items.indexOf(a)));});});
     lb.querySelector('.lb-x').addEventListener('click',close);
     lb.querySelector('.lb-prev').addEventListener('click',function(){show(i-1);});
     lb.querySelector('.lb-next').addEventListener('click',function(){show(i+1);});
