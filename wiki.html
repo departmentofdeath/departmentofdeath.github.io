@@ -189,6 +189,12 @@ td.sp img{height:40px;width:auto;display:inline-block}
 .achgrp{font-family:var(--f-pixel);font-size:.8rem;color:var(--ash);letter-spacing:.1em;text-transform:uppercase;margin:22px 0 4px}
 .new{font-family:var(--f-pixel);font-size:.7rem;color:#fff;background:var(--seal);padding:1px 6px;border-radius:3px;margin-left:8px;vertical-align:middle;letter-spacing:.06em}
 
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+@media (max-width:760px){.vids{grid-template-columns:minmax(0,1fr)}}
+.vids figure{margin:0}
+.vids video{display:block;width:100%;aspect-ratio:16/9;background:#000;border:1px solid var(--line,#3a3046);border-radius:6px}
+.shots a{display:block}
+
 /* Site çerçevesi içindeki wiki */
 html{scroll-padding-top:calc(var(--bar-h) + 20px)}
 .mast{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--slate);margin-top:0;padding-top:calc(var(--bar-h) + env(safe-area-inset-top,0px));background:none}
@@ -233,7 +239,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
     <div>
       <p class="crumbs"><a href="index.html">Ölüm Dairesi</a> / Wiki</p>
       <h1>Ölüm Dairesi Wiki<small>Department of Death · resmî oyuncu rehberi</small></h1>
-      <p class="lede">Bölgeler, ruhlar, patronlar, kule katları, eşyalar ve başarımlar. Hikâyenin sürprizleri kırmızı spoiler kutularında gizli.</p>
+      <p class="lede">Bölgeler, haritalar, ruhlar, patronlar, kule katları, eşyalar ve başarımlar. Hikâyenin sürprizleri kırmızı spoiler kutularında gizli.</p>
     </div>
     <img class="mast-art px" src="img/sprite/p_kuzgun.png" alt="">
   </div>
@@ -244,24 +250,26 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
   <div class="lbl">Fihrist</div>
   <ol>
     <li><a href="#oyun"><span>01</span>Oyun hakkında</a></li>
-    <li><a href="#hikaye"><span>02</span>Hikâye</a></li>
-    <li><a href="#bolum0"><span>03</span>Bölüm 0: İlk Mesai</a></li>
-    <li><a href="#karakterler"><span>04</span>Karakterler</a></li>
-    <li><a href="#nasil"><span>05</span>Nasıl oynanır</a></li>
-    <li><a href="#mekanikler"><span>06</span>Seri, pazarlık, kaza</a></li>
-    <li><a href="#yeni-duzen"><span>07</span>Bahis, mesai, VIP</a></li>
-    <li><a href="#ruhlar"><span>08</span>Ruh tipleri</a></li>
-    <li><a href="#bolgeler"><span>09</span>Bölgeler ve rütbeler</a></li>
-    <li><a href="#patronlar"><span>10</span>Patron ruhlar</a></li>
-    <li><a href="#kule"><span>11</span>Kule ve odalar</a></li>
-    <li><a href="#gelistirme"><span>12</span>Geliştirmeler</a></li>
-    <li><a href="#yetenekler"><span>13</span>Yetenekler</a></li>
-    <li><a href="#sokak"><span>14</span>Sokak, bakkal, lağım</a></li>
-    <li><a href="#koleksiyon"><span>15</span>Son Sözler ve Dosya 0001</a></li>
-    <li><a href="#basarimlar"><span>16</span>Onur Duvarı</a></li>
-    <li><a href="#ebedi"><span>17</span>Ebedi Mesai</a></li>
-    <li><a href="#ayarlar"><span>18</span>Ayarlar</a></li>
-    <li><a href="#ipuclari"><span>19</span>İpuçları</a></li>
+    <li><a href="#medya"><span>02</span>Videolar ve görüntüler</a></li>
+    <li><a href="#hikaye"><span>03</span>Hikâye</a></li>
+    <li><a href="#bolum0"><span>04</span>Bölüm 0: İlk Mesai</a></li>
+    <li><a href="#karakterler"><span>05</span>Karakterler</a></li>
+    <li><a href="#nasil"><span>06</span>Nasıl oynanır</a></li>
+    <li><a href="#mekanikler"><span>07</span>Seri, pazarlık, kaza</a></li>
+    <li><a href="#yeni-duzen"><span>08</span>Bahis, mesai, VIP</a></li>
+    <li><a href="#ruhlar"><span>09</span>Ruh tipleri</a></li>
+    <li><a href="#bolgeler"><span>10</span>Bölgeler ve rütbeler</a></li>
+    <li><a href="#haritalar"><span>11</span>Haritalar</a></li>
+    <li><a href="#patronlar"><span>12</span>Patron ruhlar</a></li>
+    <li><a href="#kule"><span>13</span>Kule ve odalar</a></li>
+    <li><a href="#gelistirme"><span>14</span>Geliştirmeler</a></li>
+    <li><a href="#yetenekler"><span>15</span>Yetenekler</a></li>
+    <li><a href="#sokak"><span>16</span>Sokak, bakkal, lağım</a></li>
+    <li><a href="#koleksiyon"><span>17</span>Son Sözler ve Dosya 0001</a></li>
+    <li><a href="#basarimlar"><span>18</span>Onur Duvarı</a></li>
+    <li><a href="#ebedi"><span>19</span>Ebedi Mesai</a></li>
+    <li><a href="#ayarlar"><span>20</span>Ayarlar</a></li>
+    <li><a href="#ipuclari"><span>21</span>İpuçları</a></li>
     <li><a href="privacy.html"><span>↗</span>Gizlilik politikası</a></li>
   </ol>
 </nav>
@@ -275,7 +283,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
       <p class="lead"><b>Ölüm Dairesi</b> (İngilizce adı <i>Department of Death</i>), SE Logic'in geliştirdiği kara mizahlı, aktif bir incremental oyun. Emekli olup ortadan kaybolan Azrail'in yerine alınan stajyer olarak ruhları biçer, ofis kulesinde mühürler, aylık kotayı tutturur ve rütbe rütbe yükselirsiniz.</p>
       <p>Oyun iki ekran arasında geçer. <b>Dünya</b>'da kum saati dolan kişileri biçip kaçan ruhlarını ağla yakalarsınız. Boşlukta süzülen <b>ofis kulesi</b>'nde ise o ruhların öbür tarafa geçiş belgelerini zamanlamalı bir dokunuşla mühürlersiniz. Ay süresi iki ekranda da akar ve ay sonunda yalnızca mühürlenmiş ruhlar kotaya sayılır. Bu yüzden oyun boyunca kendinize hep aynı soruyu sorarsınız: biraz daha mı biçsem, yoksa ofise dönüp mühürlesem mi?</p>
       <p>Oyun açıkken oynanır. Uygulama kapalıyken ilerleme ya da çevrimdışı kazanç yoktur. Oyun bir sonu olan hikâyeye sahiptir; finalden sonra sınırsız bir mod açılır.</p>
-      <div class="note">Bu sayfa oyunun geliştirme sürümüne göre yazıldı ve 27 Kasım 2026'da (Yeni Düzen güncellemesiyle) güncellendi. Sayılar ve isimler çıkışa kadar değişebilir. Bu güncellemeyle gelenler <span class="new">YENİ</span> etiketi taşıyor. Hikâyenin sürprizleri <b style="color:var(--seal)">kırmızı spoiler kutularında</b> gizli; açmadıkça görünmez.</div>
+      <div class="note">Bu sayfa oyunun geliştirme sürümüne göre yazıldı ve 29 Kasım 2026'da (Haritalar güncellemesiyle) güncellendi. Sayılar ve isimler çıkışa kadar değişebilir. Bu güncellemeyle gelenler <span class="new">YENİ</span> etiketi taşıyor. Hikâyenin sürprizleri <b style="color:var(--seal)">kırmızı spoiler kutularında</b> gizli; açmadıkça görünmez.</div>
     </div>
     <aside class="infobox">
       <img src="img/01_title.webp" alt="Department of Death ana menüsü: gotik köy önünde oyun logosu ve Devam, Yeni Oyun, Hikâyeyi İzle, Ayarlar butonları">
@@ -289,14 +297,38 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
         <dt>Motor</dt><dd>Godot 4</dd>
         <dt>Diller</dt><dd>Türkçe, İngilizce</dd>
         <dt>Başarım</dt><dd>62 (Google Play Games, Steam)</dd>
+        <dt>Oyun içi wiki</dt><dd>Ana menü ve duraklatma menüsünde</dd>
         <dt>Durum</dt><dd>Geliştiriliyor</dd>
       </dl>
     </aside>
   </div>
 </section>
 
+<section id="medya">
+  <h2><span class="no">02 · MADDE</span>Videolar ve ekran görüntüleri <span class="new">YENİ</span></h2>
+  <p class="lead">Oyunun güncel sürümünden çekilmiş fragman, oynanış videosu ve ekran görüntüleri. Hepsi haritalar güncellemesini içeriyor.</p>
+  <p class="muted">Oyunun içindeki wikide videolar görünmez; izlemek için departmentofdeath.github.io/wiki.html sayfasını açın.</p>
+  <div class="vids">
+    <figure><video controls playsinline preload="none" poster="media/oryantasyon_tr.webp"><source src="media/oryantasyon_tr.mp4" type="video/mp4">Tarayıcınız videoyu oynatamıyor.</video><figcaption><b>Fragman: Personel Oryantasyonu</b> · 70 sn. Daire'nin işe alım videosu: stajyere ilk gününde ne beklediği anlatılıyor.</figcaption></figure>
+    <figure><video controls playsinline preload="none" poster="media/oynanis_tr.webp"><source src="media/oynanis_tr.mp4" type="video/mp4">Tarayıcınız videoyu oynatamıyor.</video><figcaption><b>Oynanış</b> · 2 dk. Biçmek, yakalamak, mühürlemek, kule ve bölgeler, kesintisiz oyun görüntüsüyle.</figcaption></figure>
+  </div>
+  <p class="muted">Kısa 30 saniyelik fragman <a href="index.html#fragman">ana sayfada</a>. İngilizce sürümleri ana sayfada dil EN seçilince çıkar.</p>
+  <h3>Ekran görüntüleri</h3>
+  <div class="shots">
+    <figure><a href="shots/n3/tr_01.webp" target="_blank" rel="noopener"><img src="shots/n3/tr_01_t.webp" alt="Gotik Köy'de hasat şenliği; iki köylünün kum saati kırmızı" loading="lazy"></a><figcaption>Gotik Köy, 2. ay: hasat şenliği, iki kişi birden hazır.</figcaption></figure>
+    <figure><a href="shots/n3/tr_02.webp" target="_blank" rel="noopener"><img src="shots/n3/tr_02_t.webp" alt="Ofiste ölüm belgesi ve Mükemmel mühür yazısı" loading="lazy"></a><figcaption>Mühür masası: "Mükemmel mühür!"</figcaption></figure>
+    <figure><a href="shots/n3/tr_04.webp" target="_blank" rel="noopener"><img src="shots/n3/tr_04_t.webp" alt="Stajyer köyün çatısındaki iskelede, merdivenler" loading="lazy"></a><figcaption>Çatılar ve merdivenler: yukarıda ölen de kotaya yazılır.</figcaption></figure>
+    <figure><a href="shots/n3/tr_05.webp" target="_blank" rel="noopener"><img src="shots/n3/tr_05_t.webp" alt="Sisli Şehir'de saat kulesinin önünde kaçan ruh" loading="lazy"></a><figcaption>Sisli Şehir: saat kulesinin önünde kaçan bir ruh.</figcaption></figure>
+    <figure><a href="shots/n3/tr_06.webp" target="_blank" rel="noopener"><img src="shots/n3/tr_06_t.webp" alt="Ofis kulesinin kesiti ve Muhasebe katı bilgisi" loading="lazy"></a><figcaption>Kule: Muhasebe katı 6000 Mühür.</figcaption></figure>
+    <figure><a href="shots/n3/tr_07.webp" target="_blank" rel="noopener"><img src="shots/n3/tr_07_t.webp" alt="Fırtınalı Okyanus'ta gemiler ve güverte" loading="lazy"></a><figcaption>Fırtınalı Okyanus.</figcaption></figure>
+    <figure><a href="shots/n3/tr_08.webp" target="_blank" rel="noopener"><img src="shots/n3/tr_08_t.webp" alt="Arşiv odası: raflar ve A-Ç, D-K çekmeceleri" loading="lazy"></a><figcaption>Arşiv: formları doğru çekmeceye.</figcaption></figure>
+    <figure><a href="shots/n3/tr_09.webp" target="_blank" rel="noopener"><img src="shots/n3/tr_09_t.webp" alt="Ölmeyenlerin Diyarı'nda havada süzülen salon ve merdivenler" loading="lazy"></a><figcaption>Ölmeyenlerin Diyarı: havada süzülen salonlar.</figcaption></figure>
+  </div>
+  <p class="muted">Büyük boyları (1920×1080) görmek için bir görüntüye dokunun. Ekran görüntüleri basın ve içerik üreticileri için serbesttir.</p>
+</section>
+
 <section id="hikaye">
-  <h2><span class="no">02 · MADDE</span>Hikâye</h2>
+  <h2><span class="no">03 · MADDE</span>Hikâye</h2>
   <p>Ölüm Dairesi, ölüleri öbür tarafa geçiren kadim bir devlet dairesidir. Binlerce yıldır kâğıt üstünde işler: her ölümün bir dosyası, her ruhun mühürlü bir formu vardır ve <b>mühürsüz ruh öbür tarafa geçemez</b>.</p>
   <p>Dairenin tek saha görevlisi Azrail, 4000 yıl boyunca her ölümü kendisi yaptı. Bir gün masasına "Tükenmişlik İzni — Süresiz" yazan bir form bırakıp ortadan kayboldu. Ölümler gecikmeye, ruhlar ortada kalmaya, köylerde "ölemeyen" huysuz insanlar çoğalmaya başladı. Daire panikle staj ilanı verdi.</p>
   <p>Siz, öbür tarafa geçiş formunu eksiksiz dolduran tek ruhsunuz. Bu yüzden işe alındınız. Dosya numaranız 2.847.113; patronunuz size kısaca "Yüzonüç" diyor.</p>
@@ -325,7 +357,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
     </div>
   </details>
 
-  <h3>Ara Bölüm: Yeni Düzen <span class="new">YENİ</span></h3>
+  <h3>Ara Bölüm: Yeni Düzen</h3>
   <p>Azrail'in yokluğunda daire yeni kurallar, yeni kâğıtlar ve yeni sakinler edinir. Her yeni şey ilk kez göründüğünde kısa bir sahne ya da Bay Kuzgun'un bir açıklaması gelir; üç büyük olayın kendi ara sahnesi vardır: <b>bodrumun açılması</b>, <b>ilk VIP</b> ve şüphe yüzünden gelen <b>ilk denetim</b>. Bölgeler boyunca VIP'ler, müfettiş ve iskelet grevi küçük sahnelerle sürer.</p>
   <div class="shots">
     <figure><img src="img/n2/99_hikaye_bodrum_01.webp" alt="Ara sahne: boşlukta süzülen kule ve altındaki kaya" loading="lazy"><figcaption>"Kule boşlukta süzülür. Altındaki kayaya kimse bakmaz. İçinde kimse yoktur sanılır."</figcaption></figure>
@@ -337,7 +369,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="bolum0">
-  <h2><span class="no">03 · MADDE</span>Bölüm 0: İlk Mesai</h2>
+  <h2><span class="no">04 · MADDE</span>Bölüm 0: İlk Mesai</h2>
   <p>Yeni oyun, oyunun rehberi olan kısa bir önsözle başlar. <b>Bölüm 0: İlk Mesai</b>, Bay Kuzgun'un adım adım yönettiği bir oryantasyondur. İlk oyunda atlanamaz; sonraki yeni oyunlarda tekrar oynamak ya da geçmek size sorulur.</p>
   <h3>Açılış: veda partisi</h3>
   <p>Ölüm Dairesi'nde 4000 yıl boyunca tek bir izin günü olmamıştır ve o akşam Azrail için bir veda partisi verilir. Pastaya 4000 mum sığmaz ("Bir tane koyduk, temsilen"), hediye pilsiz bir altın saattir ("Zaten artık vaktin bol"). Azrail tükenmişlik iznine çıkar ve kimse onu bir daha görmez. Geriye boş bir masa, sönmüş bir pasta ve tek bir form kalır. Nermin Hanım kuyruktaki ruhlara bakar, siz bir adım öne çıkarsınız ("Ben mi?") ve işe alınırsınız.</p>
@@ -367,7 +399,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="karakterler">
-  <h2><span class="no">04 · MADDE</span>Karakterler</h2>
+  <h2><span class="no">05 · MADDE</span>Karakterler</h2>
   <div class="cast">
     <article class="who-card"><div class="pic"><img class="px" src="img/sprite/p_stajyer.png" alt="Stajyerin portresi: mor kapüşonlu kafatası"></div><div><h4>Stajyer</h4><span class="alias">"YÜZONÜÇ" · DOSYA NO. 2.847.113</span><p>Yeni ölmüş sıradan bir memur. Kocaman kafatası, küçük gövdesi ve Azrail'den kalan paslı dev tırpanıyla dairenin yeni saha görevlisi. Konuşmaz, yüz ifadeleriyle tepki verir. Beceriksiz ama azimli.</p><div class="role">Oyuncu karakteri</div></div></article>
     <article class="who-card"><div class="pic"><img class="px" src="img/sprite/p_kuzgun.png" alt="Bay Kuzgun'un portresi: kravatlı iskelet kuzgun"></div><div><h4>Bay Kuzgun</h4><span class="alias">EN: MR. CORVIN · MÜDÜR VEKİLİ</span><p>Kravatlı iskelet kuzgun. Kota takıntılı, huysuz ve iğneleyici; her lafını bir yönetmelik maddesine bağlar. Gizlice Azrail'i özler.</p><div class="role">Patronunuz: kota, ay sonu raporu, terfi, Bölüm 0 rehberi</div></div></article>
@@ -411,7 +443,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
   </details>
   <figure><img src="img/31_cs_reincarnation.webp" alt="Reenkarnasyon ara sahnesi: Nermin Hanım elinde formla stajyerin yanında duruyor" loading="lazy"><figcaption>Nermin Hanım: "Reenkarnasyon formun hazır canım. İmzalaman gerekmiyor, zaten imzaladın."</figcaption></figure>
 
-  <h3>Yeni Düzen'in yüzleri <span class="new">YENİ</span></h3>
+  <h3>Yeni Düzen'in yüzleri</h3>
   <div class="cast">
     <article class="who-card"><div class="pic"><img class="px" src="img/n2/c_puhu.png" alt="Müfettiş Puhu: melon şapkalı, papyonlu baykuş"></div><div><h4>Müfettiş Puhu</h4><span class="alias">YUKARIDAN GELEN MÜFETTİŞ</span><p>Melon şapkalı, papyonlu bir baykuş. Denetim ayında gelir; mühür bölgesi daralır, defterler açılır.</p><div class="role">Müfettiş Denetimi, karaborsa şüphesi, Muhasebe</div></div></article>
     <article class="who-card"><div class="pic"><img class="px" src="img/n2/c_usta.png" alt="Usta Kemik: gözlüklü iskelet mühendis"></div><div><h4>Usta Kemik</h4><span class="alias">TESADÜFLER ATÖLYESİ</span><p>Kafasında kaynak gözlüğü, elinde İngiliz anahtarı olan iskelet mühendis. "Dört bin yıldır kimse inmedi! Kazaların hepsini ben tasarladım."</p><div class="role">Atölye, düzenekler, tuzaklar</div></div></article>
@@ -421,7 +453,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="nasil">
-  <h2><span class="no">05 · MADDE</span>Nasıl oynanır</h2>
+  <h2><span class="no">06 · MADDE</span>Nasıl oynanır</h2>
   <ol class="loop">
     <li><b>Biç</b><span>Çan çalınca kum saati kırmızı yanan kişiye dokun.</span></li>
     <li><b>Yakala</b><span>Kaçan ruha dokun, çuvala at.</span></li>
@@ -456,6 +488,12 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
   </table></div>
   <p class="muted">Üçü de kotaya 1 ruh olarak sayılır. Lekeli mühür de mühürdür; sadece daha az para getirir.</p>
   <figure><img src="img/74_intern_office.webp" alt="Ofis ekranı: stajyer masasında, arkada kuyruk tabelası ve dosya dolapları" loading="lazy"><figcaption>Mühür masası. Masanın arkasındaki rafta stajyerin rütbe işaretleri durur.</figcaption></figure>
+  <h4>Formu yarıda bırakmak <span class="new">YENİ</span></h4>
+  <p>Açık formun sağında artık <span class="term">Sonra</span> düğmesi var. Ona (ya da Esc, kumandada B, telefonda geri tuşuna) basarsanız form masaya bırakılır ve "Form masada bekliyor" yazar. Dünyaya koşup acil bir ölümü yetiştirebilir, sonra dönebilirsiniz: aynı form, aynı ruh sizi masada bekler. Mührü tekrar basmak için masadaki mühre dokunmanız yeter.</p>
+  <div class="shots">
+    <figure><img src="img/n3/ofis_sonra.webp" alt="Açık ölüm belgesinin sağında Sonra düğmesi" loading="lazy"><figcaption>Formun sağında "Sonra" düğmesi.</figcaption></figure>
+    <figure><img src="img/n3/ofis_bekliyor.webp" alt="Masada bekleyen form ve Mühüre dokun yazısı" loading="lazy"><figcaption>"Form masada bekliyor." Dönünce mühre dokunun.</figcaption></figure>
+  </div>
   <div class="note">Ofisteyken, Ruh Ağacı'nda ya da odalardayken dünyada yeni ölüm başlamaz. Zaten kırmızı yanan kişilerin süresi dörtte bir hızla azalır. Dünyaya dönünce bekleyen ölümler birer birer gelir. İskelet Biçici aldıysanız köy siz yokken de işlemeye devam eder.</div>
 
   <h3>Ay, kota ve uyarı</h3>
@@ -475,7 +513,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="mekanikler">
-  <h2><span class="no">06 · MADDE</span>Seri, pazarlık, kaza ve emirler <span class="new">YENİ</span></h2>
+  <h2><span class="no">07 · MADDE</span>Seri, pazarlık, kaza ve emirler</h2>
   <p class="lead">Ana döngüye her ekranda küçük riskler ve seçimler ekleyen altı yeni mekanik. Sokakta seri yapar, yalvaranlarla pazarlık eder, "talihsiz kazalar" düzenlersiniz; masada acil ve çift nüshalı formlar gelir; her ay Bay Kuzgun'un özel emirleri ve beklenmedik olaylar sizi bekler.</p>
   <div class="shots">
     <figure><img src="img/93_fun_crane_armed_plea.webp" alt="Sokakta yük makarası, kum saati hazır iki kişi ve sağda yalvaran bir yaşlı kadın; sol üstte ay olayı ve emir listesi" loading="lazy"><figcaption>Veba Haftası. Sol üstte bu ayın emirleri ve seri, sağda "Kızımın düğünü yarın!" diye yalvaran bir kadın.</figcaption></figure>
@@ -502,7 +540,8 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
   <ul>
     <li><b>KABUL</b> (yeşil, kum saati): Kişiye süre verirsiniz. Saati geri sarılır ve 14 saniye sonra yeniden hazır olur. Ölüm iptal olmaz, yalnızca ertelenir.</li>
     <li><b>RET</b> (kırmızı, tırpan): Stajyer nerede olursa olsun kişi oracıkta biçilir: "Talep reddedildi." Normal ruh değeri verir ve seriyi korur.</li>
-    <li>Birkaç saniye içinde seçmezseniz kişi yalvarmaya devam eder ve kum saati her zamanki gibi akar.</li>
+    <li><b>Karar süresi artık iki kat uzun.</b> Panel açıkken yalvaranın kum saati donar ve sokak yaklaşık 3 saniye ağır çekime geçer; toplamda okuyup seçmek için 10 saniye kadar vaktiniz olur (eskiden 5 saniye kadardı). Ruh Ağacı'ndaki Hızlı Karar her seviyede ağır çekimi 1 saniye uzatır.</li>
+    <li>Süre içinde seçmezseniz kişi yalvarmaya devam eder ve kum saati her zamanki gibi akar.</li>
     <li><b>Dürüstse</b> (yaklaşık 10 kişiden 7'si) yeniden hazır olduğunda bir daha yalvarmaz; ruhunu yakaladığınızda "Minnettar ruh!" ile iki ruh değeri kadar ek Mühür verir.</li>
     <li><b>Yalancıysa</b> hazır olduğu an sokağın uzak ucuna üç kat hızla koşar. Kenara varırsa vaka gecikmiş sayılır: "Kandırıldın! Kota −1". Yetişip biçerseniz normal ruh verir. Yalancıları yalnızca Dilekçe Bürosu'ndaki Yalan Dedektörü ele verir.</li>
   </ul>
@@ -556,7 +595,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="yeni-duzen">
-  <h2><span class="no">07 · MADDE</span>Bahis, fazla mesai, VIP ve sahte form <span class="new">YENİ</span></h2>
+  <h2><span class="no">08 · MADDE</span>Bahis, fazla mesai, VIP ve sahte form</h2>
   <p class="lead">"Yeni Düzen" güncellemesi her aya bir kumar, sokağa önemli bir hedef, masaya da sahtekârlar getirdi. Bunların hepsi köyde, ilk bölgede tanıtılır; her biri ilk kez çıktığında Bay Kuzgun ne yapacağınızı anlatır.</p>
 
   <h3>Kuzgunla bahis</h3>
@@ -591,6 +630,26 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
     <figure><img src="img/n2/95_aylik_vip_street_place.webp" alt="Sokakta işaretli çeşme başı bölgesi ve altın taçlı VIP" loading="lazy"><figcaption>Kesik çizgili alan çeşme başı. Muhtar: "Randevusuz ölmem, haberin olsun."</figcaption></figure>
   </div>
 
+  <h4>Bölgeye özel VIP'ler <span class="new">YENİ</span></h4>
+  <p>Her bölgenin artık kendine özgü kıyafetli iki VIP'i var. Kimlikleri, ölüm sebepleri ve hayat hikâyeleri de bölgeye göre yazıldı; VIP formunda okunur.</p>
+  <figure><img class="px" src="img/n3/vip_lineup.webp" alt="On iki VIP yan yana: Ağa, Malikâne Hanımı, Fabrika Sahibi, Opera Yıldızı, Albay, Savaş Muhabiri, Amiral, Armatör, Başrahip, Vezir, Kadim Kont, Ölümsüz Düşes" loading="lazy"><figcaption>Soldan sağa, bölge sırasıyla on iki VIP.</figcaption></figure>
+  <div class="tbl"><table>
+    <thead><tr><th>Bölge</th><th>VIP'ler</th><th>Örnek ölüm sebebi</th></tr></thead>
+    <tbody>
+      <tr><td>Gotik Köy</td><td>Ağa · Malikâne Hanımı</td><td><i>"Tapu senetlerini sayarken nefesi kesildi"</i></td></tr>
+      <tr><td>Sisli Şehir</td><td>Fabrika Sahibi · Opera Yıldızı</td><td><i>"En tiz notada avize başına düştü"</i></td></tr>
+      <tr><td>Savaş Alanı</td><td>Albay · Savaş Muhabiri</td><td><i>"Haritayı ters tuttu, kendi siperine saldırdı"</i></td></tr>
+      <tr><td>Fırtınalı Okyanus</td><td>Amiral · Armatör</td><td><i>"Gemiyle birlikte batmayı fazla ciddiye aldı"</i></td></tr>
+      <tr><td>Antik Krallık</td><td>Başrahip · Vezir</td><td><i>"Kendi zehrini kendi şarabına koydu"</i></td></tr>
+      <tr><td>Ölmeyenlerin Diyarı</td><td>Kadim Kont · Ölümsüz Düşes</td><td><i>"Dört yüzüncü yaş mumlarını üfleyemedi"</i></td></tr>
+    </tbody>
+  </table></div>
+  <div class="shots">
+    <figure><img src="img/n3/vip_kart.webp" alt="VIP kartı: Fabrika Sahibi Cuthbert Crumble, yalnızca saat kulesi çalarken biçilebilir" loading="lazy"><figcaption>Sisli Şehir: Fabrika Sahibi yalnızca saat kulesi çalarken biçilebilir.</figcaption></figure>
+    <figure><img src="img/n3/vip_sokak.webp" alt="Okyanus güvertesinde altın taçlı amiral iki korumayla yürüyor" loading="lazy"><figcaption>Okyanus: Amiral iki korumasıyla güvertede.</figcaption></figure>
+  </div>
+  <figure><img src="img/n3/vip_form.webp" alt="Vezir Ptahmose'nin altın kenarlı VIP formu" loading="lazy" style="max-width:640px"><figcaption>Antik Krallık: Vezir'in VIP formu. "Firavunun sağ kolu, sol kolu ve arka cebiydi."</figcaption></figure>
+
   <h3>Ruh kimlikleri ve yeni form görünümleri</h3>
   <p>Artık her ruhun bir kimliği var. Ölüm belgesinde ad soyad, doğum ve ölüm tarihi, yaş, ölüm sebebi ve iki satırlık bir hayat hikâyesi yazar ("Hayatının aşkını çeşme başında buldu, sonra kaybetti."). Her form türünün kendi görünümü vardır: <b>acil</b> formda kırmızı ACİL damgası ve yırtık köşe, <b>çift nüshada</b> karbon kâğıdıyla iki sayfa, <b>VIP formunda</b> altın kenarlı parşömen ve mum mühür.</p>
   <div class="shots">
@@ -603,9 +662,14 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
   <ul>
     <li><b>RET</b> düğmesi mühür şeridinin yanında durur (ilk sahte formla birlikte görünür). Sahteyi reddederseniz "Sahte yakalandı!" ile ek Mühür alırsınız; ruh sıraya geri döner ve daha sonra yeni bir formla gelir.</li>
     <li>Gerçek bir formu reddederseniz ruh şikâyet eder: Mühür kaybedersiniz ve kombo bozulur.</li>
-    <li>Sahteyi mühürlerseniz mühür basılır, sonra "SAHTE!" yazar: değer sıfır, kombo bozulur.</li>
+    <li>Sahteyi mühürlerseniz formun üstüne büyük, kırmızı bir <b>SAHTE</b> damgası iner: değer sıfır, kombo bozulur. <span class="new">YENİ</span></li>
+    <li>RET dediğiniz form artık ortasından ikiye yırtılır ve masadan düşer. <span class="new">YENİ</span></li>
   </ul>
   <figure><img src="img/n2/95_ofis_fake_tell_age.webp" alt="Sahte form: yaş kırmızıyla çevrili, sağda RET düğmesi" loading="lazy" style="max-width:640px"><figcaption>İlk sahte form: Bay Kuzgun uyarır, tutmayan ayrıntı (yaş) bir kez işaretlenir.</figcaption></figure>
+  <div class="shots">
+    <figure><img src="img/n3/ofis_sahte.webp" alt="Ölüm belgesinin üstüne inmiş büyük kırmızı SAHTE damgası" loading="lazy"><figcaption>Sahte form mühürlenince: koca bir SAHTE damgası.</figcaption></figure>
+    <figure><img src="img/n3/ofis_yirtik.webp" alt="RET denen form ortadan ikiye yırtılmış" loading="lazy"><figcaption>RET: form ikiye yırtılır. "Bir ömür bekledim, bir de reddedildim!"</figcaption></figure>
+  </div>
 
   <h3>Karaborsa ruh</h3>
   <p>Ekrem bazen ofis penceresinde belirip fısıldar: "Kuzgun saymaz ki bunu. 6 Akçe, peşin." <b>Sat</b> derseniz ruh Ekrem'le gider: mühür yok, Mühür yok ve ruh <b>kotaya sayılmaz</b>, ama Akçe sizin. <b>Hayır</b> derseniz normal mühürlersiniz. Ayda en fazla iki teklif gelir, VIP ruhlar için hiç gelmez.</p>
@@ -622,7 +686,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 
 
 <section id="ruhlar">
-  <h2><span class="no">08 · MADDE</span>Ruh tipleri</h2>
+  <h2><span class="no">09 · MADDE</span>Ruh tipleri</h2>
   <p>Her bölgede farklı insanlar yaşar ve her biri farklı bir ruh bırakır. Değer çarpanı, o ruhun kaç Mühür ettiğini gösterir.</p>
   <div class="tbl"><table>
     <thead><tr><th></th><th>Ruh</th><th>Davranış</th><th>Değer</th></tr></thead>
@@ -643,9 +707,12 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="bolgeler">
-  <h2><span class="no">09 · MADDE</span>Bölgeler ve rütbeler</h2>
+  <h2><span class="no">10 · MADDE</span>Bölgeler ve rütbeler</h2>
   <p>Oyun altı bölgeden oluşur. Her bölge bir rütbeye karşılık gelir ve kendine özgü bir mekanik getirir. Kotalar bölgeden bölgeye büyür. Ulaştığınız bölgeler arasında bölge seçimi ekranından geçebilirsiniz.</p>
   <figure><img src="img/74_region_select.webp" alt="Bölge seçimi ekranı: altı bölgenin küçük resimleri" loading="lazy"><figcaption>Bölge seçimi ekranı.</figcaption></figure>
+  <h3>Yöre kıyafetleri <span class="new">YENİ</span></h3>
+  <p>Her bölgenin halkı artık bölgesine göre giyiniyor: köyde fırıncı ve çiftçi, şehirde polis, mucit ve hemşire, savaşta asker üniformaları, sancaktar, sıhhiyeci ve borazancı, okyanusta denizci, aşçı ve korsan, antikte rahip, mısır askeri ve mumya, Ölmeyenler'de asırlık ihtiyarlar. Her bölge kendi müziğiyle çalar; bütün müzik ve sesler gerçek enstrüman kayıtlarıyla yeniden yapıldı.</p>
+  <figure><img class="px" src="img/n3/kiyafetler.webp" alt="Altı sıra halinde bölge bölge köylü kıyafetleri" loading="lazy" style="max-width:760px"><figcaption>Yukarıdan aşağı: Gotik Köy, Sisli Şehir, Savaş Alanı, Fırtınalı Okyanus, Antik Krallık, Ölmeyenlerin Diyarı.</figcaption></figure>
   <div class="regions">
     <article class="region">
       <img src="img/73_idle_region_1.webp" alt="Gotik Köy" loading="lazy">
@@ -686,8 +753,75 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
   </div>
 </section>
 
+<section id="haritalar">
+  <h2><span class="no">11 · MADDE</span>Haritalar <span class="new">YENİ</span></h2>
+  <p class="lead">Sokaklar artık düz bir şerit değil, yaşayan bir yer. Her bölgede merdivenle çıkılan bir üst kat, sokağın iki ucunu birleştiren bir kısayol, kendi ölüm türü olan üç mekân ve aydan aya değişen bir harita var. Bir de her haritada saklı bir Dosya 0001 ipucu.</p>
+  <figure><img src="img/n3/koy_merdiven.webp" alt="Köyde stajyer merdivenden çatılardaki iskeleye tırmanıyor; sağda Değirmen ve çark kazası tabelası" loading="lazy"><figcaption>Gotik Köy, 2. ay: stajyer çatılara tırmanıyor. Sağda Değirmen mekânı, tabelasında ölüm türü: çark kazası.</figcaption></figure>
+  <p class="muted">Bölüm 0 (ilk mesai) eski sokakta oynanır; harita sistemi oradan sonra başlar.</p>
+
+  <h3>Üst kat ve merdivenler</h3>
+  <p>Her sokağın bir bölümünün üstünde yürünebilen ikinci bir kat var: köyde çatılar ve değirmen iskelesi, şehirde demiryolu köprüsü ve saat kulesi balkonu, savaşta tepe ve gözetleme kulesi, okyanusta direkler ve seren, antikte piramidin basamakları, Ölmeyenler'de havada süzülen salonlar. Lağımla birlikte her haritada artık üç seviye var.</p>
+  <ul>
+    <li><b>Çıkmak:</b> Merdivene dokunun, ya da doğrudan üst kattaki hazır kişiye. Stajyer yolu kendisi bulur, gerekirse merdiveni kullanır. Üst kat şeridine dokunmak oraya yürütür, altına dokunmak indirir. Kumandada ve klavyede yukarı/aşağı en yakın merdivene gidip tırmanır.</li>
+    <li><b>Yukarıda yaşayanlar:</b> Halkın bir kısmı üst katta yaşar ve orada ölür. Tırmanma payı olarak üst kattaki ölümün hazır penceresi biraz daha uzundur. Köyün 1. ayında üst kat boştur; ilk yukarıda ölüm 2. ayda gelir.</li>
+    <li><b>Ruhlar da çıkar:</b> Üst katın altından kaçan bir ruh bazen yukarı süzülür. Yakalamak için tırmanmanız gerekmez; ruha dokunmak yeter.</li>
+  </ul>
+
+  <h3>Kısayollar</h3>
+  <p>Köy dışındaki her bölgede sokağın uçlarını birbirine bağlayan bir kısayol var. Mühür istemez ama bir bekleme ya da soğuma süresi vardır. Bir uca dokunun: stajyer oraya yürür, sırası gelince biner. Beklerken durağın üstünde kalan süre yazar; başka bir yere dokunmak beklemeyi iptal eder.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Bölge</th><th>Kısayol</th><th>Nasıl çalışır</th></tr></thead>
+    <tbody>
+      <tr><td>Sisli Şehir</td><td>Tramvay</td><td>Sokağın iki ucu arasında. 30 saniyede bir gelir, 5 saniye durakta bekler.</td></tr>
+      <tr><td>Savaş Alanı</td><td>Ulak bisikleti</td><td>İki uç arasında hızlı. Kullanıldıktan sonra 45 saniye dinlenir.</td></tr>
+      <tr><td>Fırtınalı Okyanus</td><td>Halat</td><td>Tek yön: grandi direğinden aşağı, sokağın başına. 12 saniye soğuma. Aşağı uç "Tek yön!" der.</td></tr>
+      <tr><td>Antik Krallık</td><td>Tünel</td><td>Mezar kapağı ile piramit kapağı arasında. 6 saniye soğuma. Beşte bir ihtimalle çıkışta bir mumya uyanır: stajyeri bir an tutar ama bonus ruh demektir.</td></tr>
+      <tr><td>Ölmeyenlerin Diyarı</td><td>Kapılar</td><td>Üç kapı. Girdiğiniz kapıdan değil, rastgele başka bir kapıdan çıkarsınız. 8 saniye soğuma.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="shots">
+    <figure><img src="img/n3/sehir_tramvay.webp" alt="Sisli Şehir'de durağa yanaşmış tramvay; tabelada Tramvay burada yazıyor" loading="lazy"><figcaption>Sisli Şehir: "Tramvay burada!"</figcaption></figure>
+    <figure><img src="img/n3/savas_bisiklet.webp" alt="Savaş Alanı'nda stajyer ulak bisikletiyle siperlerin önünden geçiyor" loading="lazy"><figcaption>Savaş Alanı: ulak bisikleti.</figcaption></figure>
+    <figure><img src="img/n3/okyanus_halat.webp" alt="Okyanusta stajyer direkten gerilen halatla aşağı kayıyor" loading="lazy"><figcaption>Okyanus: direkten aşağı, tek yön.</figcaption></figure>
+    <figure><img src="img/n3/olmeyen_kapilar.webp" alt="Ölmeyenlerin Diyarı'nda Bekleme Salonu ve Kütüphane, aralarda kapılar" loading="lazy"><figcaption>Ölmeyenler: hangi kapıdan çıkacağınızı kimse bilmez.</figcaption></figure>
+  </div>
+
+  <h3>Mekânlar ve ölüm sebepleri</h3>
+  <p>Her haritada tabelalı üç mekân var. Bir mekânın yakınında ölümler daha sık olur ve orada ölen kişinin ölüm sebebi mekâna göre yazılır: tabelanın altında, kişinin başında ve ölüm belgesinde okursunuz. Kâğıt işleri tam olarak nasıl öldüğünüzü bilir.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Bölge</th><th>Mekânlar (ölüm türü)</th></tr></thead>
+    <tbody>
+      <tr><td>Gotik Köy</td><td>Meyhane (kavga) · Değirmen, üst katta (çark kazası) · Taş Köprü (düşme)</td></tr>
+      <tr><td>Sisli Şehir</td><td>Fabrika (makine kazası) · Saat Kulesi, balkon (düşme) · Hastane (yanlış ilaç)</td></tr>
+      <tr><td>Savaş Alanı</td><td>Siper (şarapnel) · Mayın Tarlası (patlama) · Sahra Hastanesi (ameliyat)</td></tr>
+      <tr><td>Fırtınalı Okyanus</td><td>Güverte (dalgaya kapılma) · Pruva Direği, üst katta (düşme) · Mutfak (zehirlenme)</td></tr>
+      <tr><td>Antik Krallık</td><td>Tapınak (kurban) · Mezar Odası (lanet) · Pazar (izdiham)</td></tr>
+      <tr><td>Ölmeyenlerin Diyarı</td><td>Bekleme Salonu (sonsuz sıra) · Kütüphane (kitap altında) · Sonsuz Merdiven (düşme)</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Aydan aya değişen harita</h3>
+  <p>2., 3. ve 4. aylarda harita hem görünüş hem oyun olarak değişir. Ay başında Bay Kuzgun ne olduğunu söyler. 5. ay (patron ayı) son hâliyle oynanır: yanık meyhane, yıkık köprü, bitmiş piramit.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Bölge</th><th>2. ay</th><th>3. ay</th><th>4. ay</th></tr></thead>
+    <tbody>
+      <tr><td>Gotik Köy</td><td>Hasat şenliği: meydan kalabalık, orada ölüm iki kat</td><td>Taş köprü çöker: stajyer enkazdan atlayarak geçer, köylüler kendi yakasında kalır</td><td>Meyhane yanar: ölüm türü duman; köprü hâlâ yıkık</td></tr>
+      <tr><td>Sisli Şehir</td><td>Saat kulesi semtine sis çöker: oradaki ruhlar yanlarına gitmeden görünmez</td><td>Grev barikatı sokağı böler: tramvay ya da lağım</td><td>Fabrika yanar: yangın ölümleri iki kat, dumanda yavaş yürünür</td></tr>
+      <tr><td>Savaş Alanı</td><td>Sıcak cephe ateşin başında; oradaki ölümler çok daha sık</td><td>Cephe sağa kayar</td><td>Cephe yine kayar ve yaya köprüsü havaya uçar: üst kat ikiye bölünür</td></tr>
+      <tr><td>Fırtınalı Okyanus</td><td>Su yükselir: alçak güvertede yavaş yürünür</td><td>Su dizlere çıkar, daha geniş ve daha yavaş</td><td>Güvertenin ortası batar: oraya yalnızca direklerden gidilir</td></tr>
+      <tr><td>Antik Krallık</td><td>Piramit bir kat büyür: inşaatta ölümler artar</td><td>Bir kat daha</td><td>Piramit biter; kum fırtınası bir semti yutar (sis, yavaşlık, kum fırtınası ölümleri)</td></tr>
+      <tr><td>Ölmeyenlerin Diyarı</td><td>Mekânlar yer değiştirir</td><td>Yine yer değiştirir</td><td>"Yukarısı aşağı olur": kalabalık havadaki ters salonlarda yaşar</td></tr>
+    </tbody>
+  </table></div>
+  <figure><img src="img/n3/koy_aylar.webp" alt="Gotik Köy haritasının 1'den 4'e kadar aylardaki hâli alt alta" loading="lazy"><figcaption>Gotik Köy, 1–4. aylar: şenlik bayrakları, çöken köprü, yanan meyhane.</figcaption></figure>
+  <figure><img src="img/n3/antik_kum.webp" alt="Antik Krallık'ta kum fırtınası sokağı sarıyor; Tapınak, Pazar ve Mezar Odası tabelaları" loading="lazy" style="max-width:640px"><figcaption>Antik Krallık, 4. ay: kum fırtınası. Tabelalarda Tapınak (kurban), Pazar (izdiham), Mezar Odası (lanet).</figcaption></figure>
+
+  <h3>Haritada saklı ipucu</h3>
+  <p>Her bölgede bir Dosya 0001 ipucu haritanın bir köşesinde, belli bir ayda durur. Ayrıntılar <a href="#koleksiyon">Son Sözler ve Dosya 0001</a> maddesinde.</p>
+</section>
+
 <section id="patronlar">
-  <h2><span class="no">10 · MADDE</span>Patron ruhlar</h2>
+  <h2><span class="no">12 · MADDE</span>Patron ruhlar</h2>
   <p>Her bölgenin 5. ayında, ayın ortasında sokağın ortasındaki patron mekânında dev bir ruh belirir. 20 saniye ekranda kalır; kaçarsa bir dakika sonra yeniden gelir. Ay biter ve patron yakalanmamışsa ay "tutmadı" sayılır ve 5. ay tekrar oynanır.</p>
   <ul class="lineup">
     <li><img class="px" src="img/sprite/p_degirmenci.png" alt="Dev Öfkeli Değirmenci"><b>Dev Öfkeli Değirmenci</b><span>Gotik Köy · değirmen</span></li>
@@ -712,10 +846,11 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
     <figure><img src="img/45_boss_set_1.webp" alt="Dev Öfkeli Değirmenci ruhu değirmenin önünde" loading="lazy"><figcaption>Dev Öfkeli Değirmenci, değirmenin önünde.</figcaption></figure>
     <figure><img src="img/45_boss_set_5.webp" alt="Firavun ruhu piramit girişinde" loading="lazy"><figcaption>Firavun, piramit girişinde.</figcaption></figure>
   </div>
+  <figure><img src="img/n3/general.webp" alt="Apoletli, nişanlı yeni General ruhu siperli tepede" loading="lazy" style="max-width:640px"><figcaption>Ölmeyi Reddeden General yeni kılığında: kasket, apolet ve nişanlar. <span class="new">YENİ</span></figcaption></figure>
 </section>
 
 <section id="kule">
-  <h2><span class="no">11 · MADDE</span>Kule ve odalar</h2>
+  <h2><span class="no">13 · MADDE</span>Kule ve odalar</h2>
   <p>Ölüm Dairesi boşlukta süzülen eğri bir kulede çalışır. Kuleyi kat kat Mühür ile satın alıp büyütürsünüz ve <b>katlar kalıcıdır</b>; terfide ya da reenkarnasyonda kaybolmaz. Her kat girilebilen bir odadır: dokunulabilir eşyaları, küçük bir bonus mini oyunu ve o odada işleyen geliştirmeleri satan bir panosu vardır. Odadayken dünyada zaman durur.</p>
   <figure><img src="img/06_tower.webp" alt="Kule kesit görünümü: katlar ve sağda İskelet Yatakhanesi kat açma penceresi" loading="lazy"><figcaption>Kule kesiti. Kilitli katlar fiyat etiketiyle bekler.</figcaption></figure>
   <div class="rooms">
@@ -728,7 +863,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
     <div class="room"><img src="img/20_room_balkon.webp" alt="Kuzgun'un Balkonu" loading="lazy"><div class="b"><h4>Kuzgun'un Balkonu</h4><span class="tag">Şef rütbesinde açılır</span><p>Bay Kuzgun bütün bölgeyi buradan izler. Teleskoptan bu ayın ilerlemesine bakabilir, bölge haritasını görebilirsiniz. Kuzgunu fazla dürtmeyin; sabrı da bir yere kadar.</p></div></div>
   </div>
 
-  <h3>Katlar neden açılır <span class="new">YENİ</span></h3>
+  <h3>Katlar neden açılır</h3>
   <p>Katlar hâlâ Mühür ile alınır, ama satın alma düğmesi ancak o kata gerçekten ihtiyaç doğunca açılır. Kilitli katta sebep ve ilerleme yazar, örneğin "Evrak yığını 64/100".</p>
   <div class="tbl"><table>
     <thead><tr><th>Kat</th><th>Sebep</th><th>Koşul</th></tr></thead>
@@ -748,7 +883,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
     <figure><img src="img/n2/96_katlar_strike.webp" alt="Ofiste grev yapan iskeletler: Yatacak yer yok!" loading="lazy"><figcaption>İskelet grevi: "Yatacak yer yok!"</figcaption></figure>
   </div>
 
-  <h3>Bodrum: dört yeni oda <span class="new">YENİ</span></h3>
+  <h3>Bodrum: dört yeni oda</h3>
   <p>Kule bir kayanın üstünde süzülür ve o kayanın içine dört oda oyulmuştur. Kule ekranını aşağı kaydırınca (ya da "Bodrum ↓" sekmesine dokununca) görünürler. Her odanın kendi mini oyunu ve yükseltme panosu vardır; dördünü de açmak <b>Bodrum Katı</b> başarımını verir.</p>
   <figure><img src="img/n2/97_oda_tower_basement.webp" alt="Kulenin altındaki kayaya oyulmuş bodrum odaları" loading="lazy" style="max-width:640px"><figcaption>Kulenin altındaki kaya ve bodrum odaları. Oda görüntüleri İngilizce sürümden.</figcaption></figure>
   <div class="rooms">
@@ -760,7 +895,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="gelistirme">
-  <h2><span class="no">12 · MADDE</span>Geliştirmeler</h2>
+  <h2><span class="no">14 · MADDE</span>Geliştirmeler</h2>
   <p>Oyunda iki para birimiyle iki tür geliştirme vardır.</p>
   <div class="tbl"><table>
     <thead><tr><th></th><th>Oda geliştirmeleri</th><th>Ruh Ağacı</th></tr></thead>
@@ -842,7 +977,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
   </tbody></table></div>
   <p>Köklerin üstünde dört gövde hattı yükselir: <b>Tırpan</b> (savuruş, pencere, menzil), <b>Mühür</b> (mükemmel alan, ruh değeri, prim, kombo), <b>Daire</b> (ağ, çuval, kat fiyatı, iskelet hızı) ve <b>Taç</b>. Taç hattı en pahalısıdır: bir uyarı mumu daha, patron ruhun daha az dokunuşla yakalanması ve her aya 15 saniye ek süre.</p>
 
-  <h3>Yeni Düzen yükseltmeleri <span class="new">YENİ</span></h3>
+  <h3>Yeni Düzen yükseltmeleri</h3>
   <p>Yeni mekaniklerin her biri için oda panolarına Mühür'le alınan yükseltmeler eklendi:</p>
   <div class="tbl"><table>
     <thead><tr><th>Yer</th><th>Yükseltmeler</th></tr></thead>
@@ -861,7 +996,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="yetenekler">
-  <h2><span class="no">13 · MADDE</span>Yetenekler</h2>
+  <h2><span class="no">15 · MADDE</span>Yetenekler</h2>
   <p>Dört yetenek vardır ve alınan her biri alt bardaki kendi yuvasına yerleşir. Bekleme süresi yoktur: her yeteneğin halkası oynadıkça dolar, dolunca yanar, dokununca kullanılır ve boşalır. Kullanacak hedef yoksa yetenek harcanmaz.</p>
   <div class="tbl"><table>
     <thead><tr><th>Yetenek</th><th>Halka neyle dolar</th><th>Etki</th></tr></thead>
@@ -875,7 +1010,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="sokak">
-  <h2><span class="no">14 · MADDE</span>Sokak, bakkal ve lağım</h2>
+  <h2><span class="no">16 · MADDE</span>Sokak, bakkal ve lağım</h2>
   <h3>Ölüm beklerken</h3>
   <p>Sokakta kimse hazır değilken de yapacak şey vardır:</p>
   <ul>
@@ -933,7 +1068,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="koleksiyon">
-  <h2><span class="no">15 · MADDE</span>Son Sözler ve Dosya 0001</h2>
+  <h2><span class="no">17 · MADDE</span>Son Sözler ve Dosya 0001</h2>
   <h3>Son Sözler kartları</h3>
   <p>Her ölü, son sözünü bir kart olarak bırakır. Toplam <b>68 kart</b> var: köy için 16, diğer beş bölge için 10'ar ve her bölgede düşebilen 2 arşiv kartı. Nadirlikler: 36 sıradan, 16 nadir, 16 efsane.</p>
   <ul>
@@ -954,6 +1089,22 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
   <h3>Dosya 0001 ipuçları</h3>
   <p>Her bölgede 3 ipucu, toplam <b>18 ipucu</b> (9 çift) vardır. Bir ipucu bölgedeki gizemli bir karakterle karşılaşmadan, biri o bölgenin albümünden, biri de patron ruhun son sözünden gelir. Terfi ettikçe ve kart topladıkça Gizli Arşiv panosunda yeni ipuçları belirir; siz de ipleri bağlayarak çiftleri eşlersiniz.</p>
   <figure><img src="img/20_room_gizli_arsiv.webp" alt="Gizli Arşiv panosu" loading="lazy"><figcaption>Gizli Arşiv'deki Dosya 0001 panosu.</figcaption></figure>
+  <p>Her bölgenin ipuçlarından biri artık <b>haritada saklı</b> ve yalnızca belli bir ayda çıkar. Küçük bir kâğıt parçasıdır; üstüne yürüyün ya da dokunun, Gizli Arşiv panosuna eklenir. Azrail'in İzi yükseltmesi varsa üstünde bir parıltı belirir. Diğer ipuçları eskisi gibi terfi ve kartlarla açılır; bulduğunuz ipucu oyundan çıksanız da kaybolmaz. <span class="new">YENİ</span></p>
+  <figure><img src="img/n3/okyanus_ipucu.webp" alt="Okyanusta pruva direğinin gözcü sepetinde parlayan bir kâğıt parçası" loading="lazy" style="max-width:640px"><figcaption>Okyanusun 3. ayında direğin tepesinde bir şey parlıyor.</figcaption></figure>
+  <details class="spoil">
+    <summary>Spoiler: haritadaki ipuçlarının yerleri <em>hangi ay, nerede</em></summary>
+    <div><div class="tbl"><table>
+      <thead><tr><th>Bölge</th><th>Ay</th><th>Nerede</th></tr></thead>
+      <tbody>
+        <tr><td>Gotik Köy</td><td>3</td><td>Çöken taş köprünün enkazında (sokak, boşluğun kenarından alınır)</td></tr>
+        <tr><td>Sisli Şehir</td><td>2</td><td>Saat kulesinin balkonunda, sisin içinde (üst kat)</td></tr>
+        <tr><td>Savaş Alanı</td><td>4</td><td>Havaya uçurulan yaya köprüsünün enkazında (sokak)</td></tr>
+        <tr><td>Fırtınalı Okyanus</td><td>3</td><td>Pruva direğinin gözcü sepetinde (üst kat, iskelenin ucundan)</td></tr>
+        <tr><td>Antik Krallık</td><td>4</td><td>Biten piramidin en üst basamağında (üst kat)</td></tr>
+        <tr><td>Ölmeyenlerin Diyarı</td><td>4</td><td>Baş aşağı kütüphanenin tavanında (sokak)</td></tr>
+      </tbody>
+    </table></div></div>
+  </details>
   <details class="spoil">
     <summary>Spoiler: bölge bölge ipuçları <em>Ekrem'in kılıklarını ve patronların sözlerini açar</em></summary>
     <div><div class="tbl"><table>
@@ -972,7 +1123,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="basarimlar">
-  <h2><span class="no">16 · MADDE</span>Onur Duvarı <span class="new">62 BAŞARIM</span></h2>
+  <h2><span class="no">18 · MADDE</span>Onur Duvarı <span class="new">62 BAŞARIM</span></h2>
   <p>Başarımlar ana menüdeki <b>Onur Duvarı</b>'nda durur ve Google Play Games ile Steam'e bağlıdır. Duvar birkaç sayfadır; oklarla ya da kumandayla sayfa çevrilir. Çerçeveler sırayla yerine düşer, mumlar titreşir, yeni açılan başarım parıldar ve ilerleme çubukları dolar (Az hareket ayarında hepsi durağandır). Toplam 62 başarım var, beşi gizli. Son on altısı yeni mekaniklerle geldi. Her başarım açıldığında bir miktar Mühür de verir.</p>
   <div class="shots">
     <figure><img src="img/85_ach_page1.webp" alt="Onur Duvarı birinci sayfa" loading="lazy"><figcaption>Onur Duvarı, 1. sayfa.</figcaption></figure>
@@ -1041,7 +1192,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
     <li><b>Üçüncü Hayat</b><i>Third Life</i><span>Üç kez reenkarne ol. Kediler dokuz hak alıyor.</span></li>
   </ul>
 
-  <p class="achgrp">Seri, pazarlık, kaza ve emirler <span class="new">YENİ</span></p>
+  <p class="achgrp">Seri, pazarlık, kaza ve emirler</p>
   <ul class="ach">
     <li><b>Toplu Tören</b><i>Group Funeral</i><span>5'lik hasat serisi yap.</span></li>
     <li><b>Kıyamet Memuru</b><i>Apocalypse Clerk</i><span>12'lik hasat serisi yap. Kuzgun bile etkilendi.</span></li>
@@ -1054,7 +1205,7 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
     <li><b>Olağanüstü Hal</b><i>State of Emergency</i><span>Olaylı 5 ayda kotayı tut.</span></li>
   </ul>
 
-  <p class="achgrp">Yeni Düzen <span class="new">YENİ</span></p>
+  <p class="achgrp">Yeni Düzen</p>
   <ul class="ach">
     <li><b>Kumarbaz</b><i>Gambler</i><span>Kuzgunla bir bahsi kazan.</span></li>
     <li><b>Cesur Yürek</b><i>Brave Heart</i><span>3 cesur bahis kazan.</span></li>
@@ -1067,17 +1218,17 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
 </section>
 
 <section id="ebedi">
-  <h2><span class="no">17 · MADDE</span>Ebedi Mesai</h2>
+  <h2><span class="no">19 · MADDE</span>Ebedi Mesai</h2>
   <p>Hikâyeyi bitirdikten sonra oyun bitmez. <b>Ebedi Mesai</b>'de Ölmeyenlerin Diyarı'nda sınırsız ay oynarsınız. Kota her ay %10 büyür; patron ayı ve terfi yoktur. Tutan her ay serinizi 1 artırır, tutmayan ay sıfırlar ve en uzun seriniz rekor olarak saklanır. Uyarı ve reenkarnasyon kuralları sürer.</p>
   <p class="muted"><i>"Ebedi Mesai, 1. ay. Ölüm bitmez, mesai de."</i> — Bay Kuzgun</p>
 </section>
 
 <section id="ayarlar">
-  <h2><span class="no">18 · MADDE</span>Ayarlar ve erişilebilirlik</h2>
+  <h2><span class="no">20 · MADDE</span>Ayarlar ve erişilebilirlik</h2>
   <div class="tbl"><table>
     <thead><tr><th>Ayar</th><th>Ne yapar</th></tr></thead>
     <tbody>
-      <tr><td>Müzik, ses efektleri</td><td>Ses düzeyleri. Ölüm zamanı çanı çalarken müzik kısa bir an kısılır.</td></tr>
+      <tr><td>Müzik, ses efektleri</td><td>Ses düzeyleri. Ölüm zamanı çanı çalarken müzik kısa bir an kısılır. Her bölgenin kendi müziği var. <span class="new">YENİ</span></td></tr>
       <tr><td>Titreşim</td><td>Telefonda biçme, yakalama, mühür ve büyük anlarda kısa titreşim. Açınca bir kez titrer.</td></tr>
       <tr><td>Ekran sallanması</td><td>Ekran sarsıntısı efektlerini açar ya da kapatır.</td></tr>
       <tr><td>Renk körlüğü</td><td>Renk ayrımını güçlendiren filtre.</td></tr>
@@ -1089,11 +1240,17 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
       <tr><td>Tam ekran, pencere boyutu, VSync</td><td>Yalnızca PC sürümünde.</td></tr>
     </tbody>
   </table></div>
-  <p>PC'de fare, klavye ve oyun kumandası desteklenir. Android'de oyun zaman zaman sizi Google Play'de değerlendirmeye davet eder; "Sonra" diyebilirsiniz.</p>
+  <p>PC'de fare, klavye ve oyun kumandası desteklenir. Android'de geri tuşu artık Esc gibi çalışır: açık pencereyi kapatır, oyunda duraklatma menüsünü açar. <span class="new">YENİ</span> Android'de oyun zaman zaman sizi Google Play'de değerlendirmeye davet eder; "Sonra" diyebilirsiniz.</p>
+  <h3>Oyun içi wiki <span class="new">YENİ</span></h3>
+  <p>Bu wiki oyunun içinde de var: ana menüde ve duraklatma menüsünde <span class="term">Wiki</span> düğmesi. İnternet varken bu sayfanın en güncel hâlini indirir, yoksa son indirdiği kopyayı gösterir. Spoiler kutuları oyunda da kapalı gelir. İçerik şimdilik yalnızca Türkçe.</p>
+  <div class="shots">
+    <figure><img src="img/n3/wiki_menu.webp" alt="Ana menüde Oyna, Hikâyeyi izle, Başarımlar, Ayarlar, Wiki ve Çıkış düğmeleri" loading="lazy"><figcaption>Ana menüde Wiki düğmesi.</figcaption></figure>
+    <figure><img src="img/n3/wiki_ekran.webp" alt="Oyun içi wiki ekranında Hikâye maddesi" loading="lazy"><figcaption>Oyun içi wiki: madde madde, önceki ve sonraki düğmeleriyle.</figcaption></figure>
+  </div>
 </section>
 
 <section id="ipuclari">
-  <h2><span class="no">19 · MADDE</span>Yeni başlayanlar için ipuçları</h2>
+  <h2><span class="no">21 · MADDE</span>Yeni başlayanlar için ipuçları</h2>
   <ul>
     <li><b>Kota mühürle tutar, biçmeyle değil.</b> Çuvalı dolu bir stajyer kotayı kaçırabilir. Ay bitmeden ofise dönmeyi unutmayın.</li>
     <li><b>Çanı duyunca bakın.</b> Ölüm çanı, birinin hazır olduğunu söyler; mini haritadaki kırmızı nokta da nerede olduğunu.</li>
@@ -1103,16 +1260,19 @@ nav.toc{top:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 20px);max-height:
     <li><b>Yatakhane erken açılmaya değer.</b> İskelet Kâtip siz dünyadayken mühürlemeye devam eder.</li>
     <li><b>Patron ayına hazırlıklı girin.</b> Patron ayın ortasında gelir. O sırada çuvalda yer açık olsun.</li>
     <li><b>Her bölgede yöre eşyalarını kovalayın.</b> Üçünü bulmak bir Nişan demek ve bu Nişan terfide kaybolmaz.</li>
-    <li><b>Seriyi kazalarla besleyin.</b> Makaranın altında iki üç hazır kişi toplanınca yükü düşürün: hem seri büyür hem her kurban ek Mühür verir. <span class="new">YENİ</span></li>
-    <li><b>Herkese süre vermeyin.</b> Yalvaranların yaklaşık üçte biri yalan söyler ve kaçar. Kota sıkışıkken biçmek daha güvenli. <span class="new">YENİ</span></li>
-    <li><b>Cesur bahsi iyi aylara saklayın.</b> Veba Haftası gibi ölümün bol olduğu aylarda %30 fazlası daha kolay tutar; Düğün Sezonu'nda Güvenli ya da hiç. <span class="new">YENİ</span></li>
-    <li><b>Fazla mesaide çanı kaçırmayın.</b> Tek bir gecikme bütün kasayı yakar. Sokak kalabalıklaşınca "Mesaiyi bitir" deyip kasayı alın. <span class="new">YENİ</span></li>
-    <li><b>Sahte formda önce tarihlere bakın.</b> Doğum, ölüm ve yaş tutuyor mu; sonra imza ve mühür. Masa panosundaki Büyüteç, tutmayan ayrıntıyı bir an parlatır. <span class="new">YENİ</span></li>
+    <li><b>Seriyi kazalarla besleyin.</b> Makaranın altında iki üç hazır kişi toplanınca yükü düşürün: hem seri büyür hem her kurban ek Mühür verir.</li>
+    <li><b>Herkese süre vermeyin.</b> Yalvaranların yaklaşık üçte biri yalan söyler ve kaçar. Kota sıkışıkken biçmek daha güvenli.</li>
+    <li><b>Cesur bahsi iyi aylara saklayın.</b> Veba Haftası gibi ölümün bol olduğu aylarda %30 fazlası daha kolay tutar; Düğün Sezonu'nda Güvenli ya da hiç.</li>
+    <li><b>Fazla mesaide çanı kaçırmayın.</b> Tek bir gecikme bütün kasayı yakar. Sokak kalabalıklaşınca "Mesaiyi bitir" deyip kasayı alın.</li>
+    <li><b>Sahte formda önce tarihlere bakın.</b> Doğum, ölüm ve yaş tutuyor mu; sonra imza ve mühür. Masa panosundaki Büyüteç, tutmayan ayrıntıyı bir an parlatır.</li>
+    <li><b>Merdivenleri unutmayın.</b> 2. aydan sonra köyde de çatıda ölen olur. Hazır kişiye doğrudan dokunursanız stajyer merdiveni kendisi bulur. <span class="new">YENİ</span></li>
+    <li><b>Kısayolu zamanlayın.</b> Tramvay 30 saniyede bir gelir, ulak bisikleti kullanıldıktan sonra 45 saniye dinlenir. Sokağın öbür ucundaki ölümü yetiştirmek için tam zamanında binin. <span class="new">YENİ</span></li>
+    <li><b>Ay başında haritaya bakın.</b> Köprü çökmüş, su yükselmiş ya da piramit büyümüş olabilir; Bay Kuzgun ne değiştiğini söyler. <span class="new">YENİ</span></li>
     <li><b>Reenkarnasyon ceza değil.</b> Kurbağa olmak komik; geri döndüğünüzde Ruh Tecrübesi ile biraz daha güçlüsünüz.</li>
   </ul>
 </section>
 <footer class="wiki-foot">
-  Ölüm Dairesi / Department of Death · SE Logic. Ekran görüntüleri geliştirme sürümünden; çıkışta değişebilir. Bu sayfa tasarım belgeleri ve oyunun güncel kodundan derlendi (son güncelleme 27 Kasım 2026).
+  Ölüm Dairesi / Department of Death · SE Logic. Ekran görüntüleri geliştirme sürümünden; çıkışta değişebilir. Bu sayfa tasarım belgeleri ve oyunun güncel kodundan derlendi (son güncelleme 29 Kasım 2026).
 </footer>
 </main>
 </div>

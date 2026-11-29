@@ -85,6 +85,12 @@ section{padding:96px 0}
 .trailer .head .sub{margin:0 auto}
 .screen{max-width:1040px;margin:0 auto;border-radius:10px;overflow:hidden;border:1px solid var(--slate-2);box-shadow:0 40px 90px -30px rgba(0,0,0,.85),0 0 0 6px rgba(42,34,51,.5)}
 .screen video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.more-vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:1100px;margin:28px auto 0}
+@media (max-width:760px){.more-vids{grid-template-columns:minmax(0,1fr)}}
+.more-vids figure{margin:0}
+.more-vids figcaption{margin-top:10px;color:var(--ash);font-size:.92rem}
+.more-vids figcaption b{color:var(--bone)}
+
 
 /* Döngü */
 .loop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
@@ -289,6 +295,14 @@ section{padding:96px 0}
     </div>
     <div class="screen rv" lang="tr"><video controls playsinline preload="none" poster="media/poster_tr.webp"><source src="media/trailer_tr.mp4" type="video/mp4">Tarayıcınız videoyu oynatamıyor.</video></div>
     <div class="screen rv" lang="en"><video controls playsinline preload="none" poster="media/poster_en.webp"><source src="media/trailer_en.mp4" type="video/mp4">Your browser can't play this video.</video></div>
+    <div class="more-vids rv" lang="tr">
+      <figure><div class="screen"><video controls playsinline preload="none" poster="media/oryantasyon_tr.webp"><source src="media/oryantasyon_tr.mp4" type="video/mp4">Tarayıcınız videoyu oynatamıyor.</video></div><figcaption><b>Fragman: Personel Oryantasyonu</b> · 70 sn</figcaption></figure>
+      <figure><div class="screen"><video controls playsinline preload="none" poster="media/oynanis_tr.webp"><source src="media/oynanis_tr.mp4" type="video/mp4">Tarayıcınız videoyu oynatamıyor.</video></div><figcaption><b>Oynanış</b> · 2 dk</figcaption></figure>
+    </div>
+    <div class="more-vids rv" lang="en">
+      <figure><div class="screen"><video controls playsinline preload="none" poster="media/oryantasyon_en.webp"><source src="media/oryantasyon_en.mp4" type="video/mp4">Your browser can't play this video.</video></div><figcaption><b>Trailer: Staff Orientation</b> · 70 s</figcaption></figure>
+      <figure><div class="screen"><video controls playsinline preload="none" poster="media/oynanis_en.webp"><source src="media/oynanis_en.mp4" type="video/mp4">Your browser can't play this video.</video></div><figcaption><b>Gameplay</b> · 2 min</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -315,7 +329,7 @@ section{padding:96px 0}
 
     <div class="mech-row rv">
       <div>
-        <p class="eyebrow"><span lang="tr">Her ay başka bir mesai</span><span lang="en">No two months alike</span><span class="badge-new" lang="tr">YENİ</span><span class="badge-new" lang="en">NEW</span></p>
+        <p class="eyebrow"><span lang="tr">Her ay başka bir mesai</span><span lang="en">No two months alike</span></p>
         <h3 class="h-lg"><span lang="tr">Seri yap, pazarlık et, kaza düzenle</span><span lang="en">Chain reaps, haggle, stage accidents</span></h3>
         <p class="sub" lang="tr">Döngüye her ekranda küçük riskler ve seçimler eklendi. Yalvaran adama süre mi vereceksin, yoksa yükü tam üstüne mi düşüreceksin?</p>
         <p class="sub" lang="en">Every screen now has small risks and choices. Will you give the pleading man more time, or drop the load right on top of him?</p>
@@ -334,7 +348,7 @@ section{padding:96px 0}
     <div class="mech-row flip rv">
       <div class="media"><img src="img/n2/95_aylik_bet_card.webp" alt="Bay Kuzgun'un bahis kartları: Yok sağ ol, Güvenli, Cesur" loading="lazy" width="1280" height="720"></div>
       <div>
-        <p class="eyebrow"><span lang="tr">Yeni Düzen</span><span lang="en">The New Order</span><span class="badge-new" lang="tr">YENİ</span><span class="badge-new" lang="en">NEW</span></p>
+        <p class="eyebrow"><span lang="tr">Yeni Düzen</span><span lang="en">The New Order</span></p>
         <h3 class="h-lg"><span lang="tr">Bahse gir, mesaiye kal, sahteyi yakala</span><span lang="en">Bet, work overtime, catch the forgeries</span></h3>
         <p class="sub" lang="tr">Kuzgunla bahse gir, VIP'leri protokole uygun biç, sahte formları reddet ve kulenin altındaki bodrumu keşfet.</p>
         <p class="sub" lang="en">Bet with the Crow, reap VIPs by protocol, reject forged forms and explore the basement under the tower.</p>
@@ -347,6 +361,24 @@ section{padding:96px 0}
           <div><b><span lang="tr">Bodrum</span><span lang="en">The Basement</span></b><span lang="tr">Atölye, Dilekçe Bürosu, Kum Saati Atölyesi ve Kantin.</span><span lang="en">Workshop, Petitions Office, Hourglass Workshop and Canteen.</span></div>
         </div>
       </div>
+    </div>
+
+    <div class="mech-row rv">
+      <div>
+        <p class="eyebrow"><span lang="tr">Yaşayan haritalar</span><span lang="en">Living maps</span><span class="badge-new" lang="tr">YENİ</span><span class="badge-new" lang="en">NEW</span></p>
+        <h3 class="h-lg"><span lang="tr">Çatılara tırman, tramvaya yetiş</span><span lang="en">Climb the roofs, catch the tram</span></h3>
+        <p class="sub" lang="tr">Her bölgenin sokağı artık üç katlı ve her ay değişiyor. Köprü çöker, su yükselir, piramit büyür; sen de kısayolları öğrenirsin.</p>
+        <p class="sub" lang="en">Every region's street now has three levels and changes month by month. Bridges fall, water rises, the pyramid grows, and you learn the shortcuts.</p>
+        <div class="mech">
+          <div><b><span lang="tr">Üst Kat</span><span lang="en">Upper Level</span></b><span lang="tr">Çatılar, direkler, piramit basamakları. Merdivenle çık, yukarıda öleni biç.</span><span lang="en">Roofs, masts, pyramid steps. Climb a ladder and reap who dies up there.</span></div>
+          <div><b><span lang="tr">Kısayollar</span><span lang="en">Shortcuts</span></b><span lang="tr">Tramvay, ulak bisikleti, halat, tünel ve rastgele kapılar.</span><span lang="en">Tram, courier bike, zip line, tunnel and random doors.</span></div>
+          <div><b><span lang="tr">Mekânlar</span><span lang="en">Places</span></b><span lang="tr">Meyhanede kavga, hastanede yanlış ilaç. Form nasıl öldüğünü bilir.</span><span lang="en">A tavern brawl, the wrong medicine at the hospital. The form knows how you died.</span></div>
+          <div><b><span lang="tr">Bölge VIP'leri</span><span lang="en">Regional VIPs</span></b><span lang="tr">Ağa, Opera Yıldızı, Amiral, Kadim Kont… her bölgede iki yeni önemli ölü.</span><span lang="en">The Agha, the Opera Star, the Admiral, the Ancient Count: two new VIPs per region.</span></div>
+          <div><b><span lang="tr">Değişen Aylar</span><span lang="en">Changing Months</span></b><span lang="tr">Hasat şenliği, grev barikatı, kayan cephe, kum fırtınası.</span><span lang="en">Harvest festival, strike barricade, shifting front, sandstorm.</span></div>
+          <div><b><span lang="tr">Saklı İpucu</span><span lang="en">Hidden Clue</span></b><span lang="tr">Her haritada, belli bir ayda bir Dosya 0001 parçası.</span><span lang="en">A scrap of File 0001 on every map, in one month only.</span></div>
+        </div>
+      </div>
+      <div class="media"><img src="img/n3/koy_merdiven.webp" alt="Köyde stajyer merdivenden çatılardaki iskeleye tırmanıyor" loading="lazy" width="1280" height="720"></div>
     </div>
 
     <div class="feat rv">
@@ -449,19 +481,25 @@ section{padding:96px 0}
       <p class="eyebrow"><span lang="tr">Galeri</span><span lang="en">Gallery</span></p>
       <h2 class="h-xl"><span lang="tr">Ekran görüntüleri</span><span lang="en">Screenshots</span></h2>
     </div>
-    <div class="gal rv">
-      <a href="shots/ss2.webp" data-lb><img src="shots/ss2_t.webp" alt="Ofiste ölüm belgesini mühürleme" loading="lazy"></a>
-      <a href="shots/ss1.webp" data-lb><img src="shots/ss1_t.webp" alt="Gotik köyde biçme" loading="lazy"></a>
-      <a href="shots/ss3.webp" data-lb><img src="shots/ss3_t.webp" alt="Değirmenin önünde stajyer ve iskelet personel" loading="lazy"></a>
-      <a href="shots/ss4.webp" data-lb><img src="shots/ss4_t.webp" alt="Sisli şehirde kaçan ruh" loading="lazy"></a>
-      <a href="shots/ss6.webp" data-lb><img src="shots/ss6_t.webp" alt="Fırtınalı okyanusta gemiler" loading="lazy"></a>
-      <a href="shots/ss5.webp" data-lb><img src="shots/ss5_t.webp" alt="Ofis kulesi ve kat inşası" loading="lazy"></a>
-      <a href="shots/ss7.webp" data-lb><img src="shots/ss7_t.webp" alt="Arşiv odası: dosyaları çekmecelere ayırma" loading="lazy"></a>
-      <a href="shots/ss8.webp" data-lb><img src="shots/ss8_t.webp" alt="Soluk ve sisli Ölmeyenlerin Diyarı" loading="lazy"></a>
-      <a href="img/n2/95_ofis_cert_vip.webp" data-lb><img src="img/n2/95_ofis_cert_vip.webp" alt="Altın kenarlı VIP ölüm belgesi" loading="lazy"></a>
-      <a href="img/n2/96_katlar_plea_buttons.webp" data-lb><img src="img/n2/96_katlar_plea_buttons.webp" alt="Yalvaran kadın ve KABUL, RET düğmeleri" loading="lazy"></a>
-      <a href="img/n2/95_aylik_vip_street_place.webp" data-lb><img src="img/n2/95_aylik_vip_street_place.webp" alt="Sokakta VIP ve çeşme başı bölgesi" loading="lazy"></a>
-      <a href="img/n2/99_hikaye_bodrum_05.webp" data-lb><img src="img/n2/99_hikaye_bodrum_05.webp" alt="Bodrumdaki dört oda ve Bayan Kemiksiz" loading="lazy"></a>
+    <div class="gal rv" lang="tr">
+      <a href="shots/n3/tr_01.webp" data-lb><img src="shots/n3/tr_01_t.webp" alt="Gotik Köy'de hasat şenliği" loading="lazy"></a>
+      <a href="shots/n3/tr_02.webp" data-lb><img src="shots/n3/tr_02_t.webp" alt="Ofiste mükemmel mühür" loading="lazy"></a>
+      <a href="shots/n3/tr_04.webp" data-lb><img src="shots/n3/tr_04_t.webp" alt="Köyün çatıları ve merdivenleri" loading="lazy"></a>
+      <a href="shots/n3/tr_05.webp" data-lb><img src="shots/n3/tr_05_t.webp" alt="Sisli şehirde kaçan ruh" loading="lazy"></a>
+      <a href="shots/n3/tr_06.webp" data-lb><img src="shots/n3/tr_06_t.webp" alt="Ofis kulesi ve Muhasebe katı" loading="lazy"></a>
+      <a href="shots/n3/tr_07.webp" data-lb><img src="shots/n3/tr_07_t.webp" alt="Fırtınalı okyanus" loading="lazy"></a>
+      <a href="shots/n3/tr_08.webp" data-lb><img src="shots/n3/tr_08_t.webp" alt="Arşiv odası" loading="lazy"></a>
+      <a href="shots/n3/tr_09.webp" data-lb><img src="shots/n3/tr_09_t.webp" alt="Ölmeyenlerin Diyarı'nda havada salonlar" loading="lazy"></a>
+    </div>
+    <div class="gal rv" lang="en">
+      <a href="shots/n3/en_01.webp" data-lb><img src="shots/n3/en_01_t.webp" alt="Harvest festival in the Gothic Village" loading="lazy"></a>
+      <a href="shots/n3/en_02.webp" data-lb><img src="shots/n3/en_02_t.webp" alt="A perfect stamp in the office" loading="lazy"></a>
+      <a href="shots/n3/en_04.webp" data-lb><img src="shots/n3/en_04_t.webp" alt="Village rooftops and ladders" loading="lazy"></a>
+      <a href="shots/n3/en_05.webp" data-lb><img src="shots/n3/en_05_t.webp" alt="A soul fleeing in the Foggy City" loading="lazy"></a>
+      <a href="shots/n3/en_06.webp" data-lb><img src="shots/n3/en_06_t.webp" alt="The office tower and Accounting floor" loading="lazy"></a>
+      <a href="shots/n3/en_07.webp" data-lb><img src="shots/n3/en_07_t.webp" alt="The Stormy Ocean" loading="lazy"></a>
+      <a href="shots/n3/en_08.webp" data-lb><img src="shots/n3/en_08_t.webp" alt="The Archive room" loading="lazy"></a>
+      <a href="shots/n3/en_09.webp" data-lb><img src="shots/n3/en_09_t.webp" alt="Floating halls in the Realm of the Undying" loading="lazy"></a>
     </div>
   </div>
 </section>
@@ -510,7 +548,7 @@ section{padding:96px 0}
           <li><a href="assets/keyart.png" download><span lang="tr">Ana görsel, yazısız</span><span lang="en">Key art, no text</span><small>3840×1240</small></a></li>
           <li><a href="assets/og.jpg" download><span lang="tr">Kapsül görseli</span><span lang="en">Capsule art</span><small>1232×706</small></a></li>
           <li><a href="assets/icon.png" download><span lang="tr">Uygulama ikonu</span><span lang="en">App icon</span><small>256×256</small></a></li>
-          <li><a href="shots/ss2.webp" download><span lang="tr">Ekran görüntüleri (galerideki tümü 1920×1080)</span><span lang="en">Screenshots (all gallery images are 1920×1080)</span><small>WEBP</small></a></li>
+          <li><a href="shots/n3/tr_01.webp" download><span lang="tr">Ekran görüntüleri (galerideki tümü 1920×1080)</span><span lang="en">Screenshots (all gallery images are 1920×1080)</span><small>WEBP</small></a></li>
         </ul>
       </div>
     </div>
